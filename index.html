@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>job application</title>
+</head>
+<body>
+    <h1>Job Application Form</h1>
+    <form action="./controller.html" method="post">
+    <label for="name">Full Name:</label>
+    <input type="text" id="f-name" placeholder="First Name" name="name" required> &nbsp;&nbsp;<input type="text" id="l-name" placeholder="Last Name" name="name" required><br><br>
+    <label for="email">Email:</label>
+    <input type="email" id="email" placeholder="Enter your email" name="email" required><br><br>
+    <label for="phone">Phone:</label>
+    <input type="tel" id="phone" placeholder="Enter your phone number" name="phone"><br><br>
+    <label for="business">Type of Business:</label>
+    <select id="business" name="Type of Business">
+        <option value="technology">Technology</option>
+        <option value="finance">Finance</option>
+        <option value="healthcare">Healthcare</option>
+        <option value="education">Education</option>
+        <option value="other">Other</option>
+    </select><br><br>
+    <label for="navigation">Navigation Bar Items:</label><br>
+     <input type="radio" id="navigation" name="navigation" value="home">
+    <label for="navigation">Home</label>
+    <input type="radio" id="about" name="navigation" value="about">
+    <label for="about">About</label> 
+    <input type="radio" id="contact" name="navigation" value="contact">
+    <label for="contact">Contact</label><br><br>
+    <label for="password">Password:</label>
+    <input type="password" id="password" placeholder="Enter your password"name="password" required><br><br>
+    <label for="Date of Birth">Date of Birth:</label>
+    <input type="date" id="Date of Birth" name="Date of Birth" required><br><br>
+    <label for="Details">Details:</label><br>
+    <textarea cols="50" rows="10" id="Details" name="Details" placeholder="Provide any additional information"></textarea><br><br>
+    <input type="submit" value="Submit Application">
+    <button type="reset">Reset</button>
+    </form>
+
+</body>
+</html>
